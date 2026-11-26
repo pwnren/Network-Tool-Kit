@@ -1,10 +1,12 @@
-[![Network Tool Kit v3.4 Dashboard](dashboard.png)](https://pwnren.github.io/Network-Tool-Kit/)
-
-[Launch Network Tool Kit Online](https://pwnren.github.io/Network-Tool-Kit/)
-
 # Network Tool Kit
 
 **Version 3.4 | Standalone HTML | Enterprise & OT Networking**
+
+[![Launch Online](https://img.shields.io/badge/Launch-Online-blue)](https://pwnren.github.io/Network-Tool-Kit/)
+[![Download Offline](https://img.shields.io/badge/Download-Offline-green)](https://github.com/pwnren/Network-Tool-Kit/releases/latest)
+![License](https://img.shields.io/badge/License-MIT-blue)
+
+[![Network Tool Kit Dashboard](dashboard.png)](https://pwnren.github.io/Network-Tool-Kit/)
 
 ## Overview
 
