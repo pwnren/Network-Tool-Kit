@@ -88,6 +88,4 @@ Please use sanitized configurations and command outputs when submitting issues.
 
 ## Acknowledgments
 
-The Cisco IOS baseline builder draws from the pwnren/Cisco-IOS-Secure-Baseline-Hardening repository.
-
 This is an independent project and is not affiliated with or endorsed by Cisco.
